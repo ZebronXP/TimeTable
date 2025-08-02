@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Siddhi's JEE Mind Maps</title>
+    <link rel="stylesheet" href="../css/mindmap.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+    />
+    <script src="https://cdn.jsdelivr.net/npm/konva@8.3.2/konva.min.js"></script>
+    <style></style>
+  </head>
+  <body>
+    <div class="container">
+      <header>
+        <a href="#" class="logo">Siddhi<span>JEE</span></a>
+        <button class="theme-toggle" id="themeToggle">
+          <i class="fas fa-moon"></i> Dark Mode
+        </button>
+        <nav>
+          <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="TimeTable.html">Timetable</a></li>
+            <li><a href="resources.html">Resources</a></li>
+          </ul>
+        </nav>
+      </header>
+
+      <h1>Interactive Mind Maps</h1>
+
+      <div class="controls">
+        <button class="control-btn" id="physicsBtn">
+          <i class="fas fa-atom"></i> Physics
+        </button>
+        <button class="control-btn" id="chemistryBtn">
+          <i class="fas fa-flask"></i> Chemistry
+        </button>
+        <button class="control-btn" id="mathsBtn">
+          <i class="fas fa-square-root-alt"></i> Maths
+        </button>
+        <button class="control-btn" id="zoomInBtn">
+          <i class="fas fa-search-plus"></i> Zoom In
+        </button>
+        <button class="control-btn" id="zoomOutBtn">
+          <i class="fas fa-search-minus"></i> Zoom Out
+        </button>
+        <button class="control-btn" id="downloadBtn">
+          <i class="fas fa-download"></i> Download
+        </button>
+      </div>
+
+      <div class="mindmap-container">
+        <div id="mindmap"></div>
+        <div class="floating-nodes" id="floatingNodes"></div>
+      </div>
+    </div>
+
+    <footer>&copy; 2023 Siddhi's JEE Journey. All rights reserved.</footer>
+
+    <script src="../js/mindmap.js"></script>
+  </body>
+</html>

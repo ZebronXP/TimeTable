@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Siddhi's Wellness Hub</title>
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+    />
+    <link rel="stylesheet" href="../css/motivation.css" />
+  </head>
+  <body>
+    <!-- Navbar -->
+    <nav class="navbar">
+      <div class="logo">SiddhiJEE</div>
+      <div class="nav-links">
+        <a href="index.html"><i class="fas fa-home"></i> Home</a>
+        <a href="timetable.html"
+          ><i class="fas fa-calendar-alt"></i> Timetable</a
+        >
+        <a href="resources.html"><i class="fas fa-book"></i> Resources</a>
+
+        <a href="#" class="active"><i class="fas fa-heart"></i> Wellness</a>
+      </div>
+      <button class="theme-toggle" id="themeToggle">
+        <i class="fas fa-moon"></i> Dark Mode
+      </button>
+    </nav>
+
+    <!-- Main Content -->
+    <div class="container">
+      <h1><i class="fas fa-heartbeat"></i> Wellness Hub</h1>
+
+      <!-- Breathing Exercise -->
+      <div class="wellness-section">
+        <h2 class="section-title">
+          <i class="fas fa-wind"></i> Breathing Exercise
+        </h2>
+        <div class="breathing-container">
+          <div class="breathing-circle" id="breathingCircle">Breathe In</div>
+          <div class="breathing-instructions">
+            <p>
+              Follow the animation: Breathe in for 4 seconds, hold for 4, exhale
+              for 4
+            </p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Study Break Timer -->
+      <div class="wellness-section">
+        <h2 class="section-title">
+          <i class="fas fa-clock"></i> Study Break Timer
+        </h2>
+        <div class="timer-container">
+          <div class="timer-display" id="timerDisplay">05:00</div>
+          <div class="timer-controls">
+            <button class="timer-btn" id="startTimer">
+              <i class="fas fa-play"></i> Start
+            </button>
+            <button class="timer-btn" id="resetTimer">
+              <i class="fas fa-redo"></i> Reset
+            </button>
+          </div>
+          <p class="timer-instructions">
+            Take a 5-minute break every 45-60 minutes of studying
+          </p>
+        </div>
+      </div>
+
+      <!-- Motivational Quote -->
+      <div class="wellness-section">
+        <h2 class="section-title">
+          <i class="fas fa-quote-left"></i> Daily Motivation
+        </h2>
+        <div class="quotes-container" id="quotesContainer">
+          <p class="quote">
+            "Success is the sum of small efforts, repeated day in and day out."
+          </p>
+          <p class="author">— Robert Collier</p>
+        </div>
+      </div>
+
+      <!-- Wellness Tips -->
+      <div class="wellness-section">
+        <h2 class="section-title">
+          <i class="fas fa-lightbulb"></i> Wellness Tips
+        </h2>
+        <div class="tips-container">
+          <div class="tip-card">
+            <div class="tip-icon"><i class="fas fa-water"></i></div>
+            <h3 class="tip-title">Stay Hydrated</h3>
+            <p>
+              Drink at least 2-3 liters of water daily to maintain focus and
+              energy levels.
+            </p>
+          </div>
+          <div class="tip-card">
+            <div class="tip-icon"><i class="fas fa-walking"></i></div>
+            <h3 class="tip-title">Move Regularly</h3>
+            <p>
+              Take short walks every hour to improve circulation and mental
+              clarity.
+            </p>
+          </div>
+          <div class="tip-card">
+            <div class="tip-icon"><i class="fas fa-apple-alt"></i></div>
+            <h3 class="tip-title">Healthy Snacks</h3>
+            <p>
+              Choose nuts, fruits, and yogurt over sugary snacks for sustained
+              energy.
+            </p>
+          </div>
+          <div class="tip-card">
+            <div class="tip-icon"><i class="fas fa-moon"></i></div>
+            <h3 class="tip-title">Quality Sleep</h3>
+            <p>Aim for 7-8 hours of sleep to enhance memory consolidation.</p>
+          </div>
+          <div class="tip-card">
+            <div class="tip-icon"><i class="fas fa-meditation"></i></div>
+            <h3 class="tip-title">Mindfulness</h3>
+            <p>Practice 5 minutes of meditation daily to reduce stress.</p>
+          </div>
+          <div class="tip-card">
+            <div class="tip-icon"><i class="fas fa-laptop"></i></div>
+            <h3 class="tip-title">Screen Breaks</h3>
+            <p>
+              Follow the 20-20-20 rule: Every 20 minutes, look at something 20
+              feet away for 20 seconds.
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Footer -->
+    <footer>&copy; 2023 Siddhi's JEE Journey. All rights reserved.</footer>
+    <script src="../js/"></script>
+  </body>
+</html>

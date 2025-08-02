@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Motivation Station</title>
+    <link rel="stylesheet" href="../css/wellness.css" />
+  </head>
+  <body>
+    <!-- Navbar -->
+    <nav class="navbar">
+      <a href="#" class="logo">MOTIV8</a>
+      <div class="menu-toggle" id="mobile-menu">☰</div>
+      <ul class="nav-links" id="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="TimeTable.html">TimeTable</a></li>
+        <li><a href="resources.html">Resources</a></li>
+      </ul>
+    </nav>
+
+    <!-- Main Content -->
+    <div class="container">
+      <div class="hero">
+        <h1 class="floating">IGNITE YOUR GREATNESS</h1>
+        <p>
+          Unlock your potential with daily motivation and inspiration. Your
+          journey to success starts with a single step.
+        </p>
+      </div>
+
+      <div class="motivation-cards">
+        <div class="card">
+          <div class="quote-icon">❝</div>
+          <h2>Believe</h2>
+          <p>
+            "Whether you think you can or you think you can't, you're right." -
+            Henry Ford
+          </p>
+          <p>
+            Your mindset determines your success. Cultivate a growth mindset and
+            watch your potential unfold.
+          </p>
+        </div>
+
+        <div class="card">
+          <div class="quote-icon">❞</div>
+          <h2>Persist</h2>
+          <p>
+            "Success is not final, failure is not fatal: It is the courage to
+            continue that counts." - Winston Churchill
+          </p>
+          <p>
+            Every setback is a setup for a comeback. Keep pushing forward no
+            matter what.
+          </p>
+        </div>
+
+        <div class="card">
+          <div class="quote-icon">❝</div>
+          <h2>Achieve</h2>
+          <p>
+            "The only limit to our realization of tomorrow is our doubts of
+            today." - Franklin D. Roosevelt
+          </p>
+          <p>
+            Dream big, set goals, take action. Your future is created by what
+            you do today.
+          </p>
+        </div>
+      </div>
+
+      <a href="#" class="cta-button">GET MOTIVATED NOW</a>
+    </div>
+
+    <script>
+      // Mobile menu toggle
+      const mobileMenu = document.getElementById("mobile-menu");
+      const navLinks = document.getElementById("nav-links");
+
+      mobileMenu.addEventListener("click", () => {
+        navLinks.classList.toggle("active");
+      });
+
+      // Close menu when clicking a link
+      document.querySelectorAll(".nav-links a").forEach((link) => {
+        link.addEventListener("click", () => {
+          navLinks.classList.remove("active");
+        });
+      });
+
+      // Scroll animation
+      document.addEventListener("scroll", () => {
+        const scrollPosition = window.scrollY;
+        const navbar = document.querySelector(".navbar");
+
+        if (scrollPosition > 50) {
+          navbar.style.padding = "1rem 5%";
+          navbar.style.background = "rgba(10, 10, 20, 0.95)";
+        } else {
+          navbar.style.padding = "1.5rem 5%";
+          navbar.style.background = "rgba(10, 10, 20, 0.8)";
+        }
+      });
+
+      // Floating animation for cards on hover
+      document.querySelectorAll(".card").forEach((card) => {
+        card.addEventListener("mouseenter", () => {
+          card.classList.add("floating");
+        });
+
+        card.addEventListener("mouseleave", () => {
+          card.classList.remove("floating");
+        });
+      });
+    </script>
+  </body>
+</html>

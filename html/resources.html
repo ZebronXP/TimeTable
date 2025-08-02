@@ -1,0 +1,389 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Siddhi's Study Resources</title>
+    <style></style>
+    <link rel="stylesheet" href="../css/resources.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css"
+    />
+  </head>
+  <body>
+    <div class="container">
+      <header>
+        <a href="index.html" class="logo">Siddhi<span>JEE</span></a>
+        <nav>
+          <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="timetable.html">Timetable</a></li>
+            <li><a href="#" class="active">Resources</a></li>
+
+            <li><a href="#">Contact</a></li>
+          </ul>
+        </nav>
+      </header>
+
+      <div class="page-header">
+        <h1>Study <span>Resources</span></h1>
+        <p>
+          Organize all your study materials in one place. Upload notes, save
+          video links, create cheat sheets, and track your progress.
+        </p>
+      </div>
+
+      <div class="tabs">
+        <button class="tab-btn active" data-tab="videos">Video Library</button>
+        <button class="tab-btn" data-tab="notes">My Notes</button>
+        <button class="tab-btn" data-tab="cheatsheets">Cheat Sheets</button>
+        <button class="tab-btn" data-tab="progress">Progress</button>
+      </div>
+
+      <!-- Video Library Tab -->
+      <div class="tab-content active" id="videos">
+        <div class="resource-section">
+          <h2 class="section-title">
+            <i class="fas fa-video"></i> Add New Video Resource
+          </h2>
+          <div class="form-group">
+            <label for="video-title">Video Title</label>
+            <input
+              type="text"
+              id="video-title"
+              placeholder="e.g. Organic Chemistry Basics"
+            />
+          </div>
+          <div class="form-group">
+            <label for="video-url">YouTube URL</label>
+            <input
+              type="url"
+              id="video-url"
+              placeholder="https://www.youtube.com/watch?v=..."
+            />
+          </div>
+          <div class="form-group">
+            <label for="video-subject">Subject</label>
+            <select id="video-subject">
+              <option value="">Select Subject</option>
+              <option value="physics">Physics</option>
+              <option value="chemistry">Chemistry</option>
+              <option value="maths">Mathematics</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label for="video-topic">Topic</label>
+            <input
+              type="text"
+              id="video-topic"
+              placeholder="e.g. Thermodynamics, Algebra"
+            />
+          </div>
+          <div class="form-group">
+            <label for="video-notes">Notes</label>
+            <textarea
+              id="video-notes"
+              rows="3"
+              placeholder="Add your personal notes about this video"
+            ></textarea>
+          </div>
+          <button class="upload-btn" id="save-video-btn">
+            <i class="fas fa-save"></i> Save Video
+          </button>
+        </div>
+
+        <div class="resource-section">
+          <h2 class="section-title">
+            <i class="fas fa-photo-film"></i> Saved Videos
+          </h2>
+          <div class="video-grid" id="video-grid">
+            <!-- Sample Video Card -->
+            <div class="resource-card">
+              <div class="video-thumbnail">
+                <img
+                  src="https://i.ytimg.com/vi/dQw4w9WgXcQ/hqdefault.jpg"
+                  alt="Video Thumbnail"
+                />
+                <div class="play-icon"><i class="fas fa-play"></i></div>
+              </div>
+              <div class="resource-info">
+                <h3>Organic Chemistry - Basic Principles</h3>
+                <div class="resource-meta">
+                  <span><i class="fas fa-clock"></i> 25:40</span>
+                  <span><i class="fas fa-calendar"></i> 15 Jun 2023</span>
+                </div>
+                <div class="resource-tags">
+                  <span class="tag">Chemistry</span>
+                  <span class="tag">GOC</span>
+                </div>
+                <div class="actions">
+                  <button class="action-btn view-btn">
+                    <i class="fas fa-eye"></i> View
+                  </button>
+                  <button class="action-btn edit-btn">
+                    <i class="fas fa-edit"></i> Edit
+                  </button>
+                  <button class="action-btn delete-btn">
+                    <i class="fas fa-trash"></i> Delete
+                  </button>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- My Notes Tab -->
+      <div class="tab-content" id="notes">
+        <div class="resource-section">
+          <h2 class="section-title">
+            <i class="fas fa-upload"></i> Upload Notes
+          </h2>
+          <div class="upload-area" id="upload-area">
+            <i class="fas fa-cloud-upload-alt"></i>
+            <p>Drag & drop your files here or click to browse</p>
+            <input type="file" id="file-input" style="display: none" multiple />
+            <button
+              class="upload-btn"
+              onclick="document.getElementById('file-input').click()"
+            >
+              <i class="fas fa-folder-open"></i> Select Files
+            </button>
+          </div>
+
+          <div class="form-group">
+            <label for="note-title">Title</label>
+            <input
+              type="text"
+              id="note-title"
+              placeholder="e.g. Electrochemistry Notes"
+            />
+          </div>
+          <div class="form-group">
+            <label for="note-subject">Subject</label>
+            <select id="note-subject">
+              <option value="">Select Subject</option>
+              <option value="physics">Physics</option>
+              <option value="chemistry">Chemistry</option>
+              <option value="maths">Mathematics</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label for="note-topic">Topic</label>
+            <input
+              type="text"
+              id="note-topic"
+              placeholder="e.g. Electrochemistry, Integration"
+            />
+          </div>
+          <div class="form-group">
+            <label for="note-description">Description</label>
+            <textarea
+              id="note-description"
+              rows="3"
+              placeholder="Add description about these notes"
+            ></textarea>
+          </div>
+          <button class="upload-btn" id="save-note-btn">
+            <i class="fas fa-save"></i> Save Notes
+          </button>
+        </div>
+
+        <div class="resource-section">
+          <h2 class="section-title">
+            <i class="fas fa-file-alt"></i> My Notes
+          </h2>
+          <div class="notes-grid" id="notes-grid">
+            <!-- Sample Note Card -->
+            <div class="resource-card">
+              <div class="resource-info">
+                <h3>Electrochemistry Notes</h3>
+                <div class="resource-meta">
+                  <span><i class="fas fa-file-pdf"></i> PDF</span>
+                  <span><i class="fas fa-calendar"></i> 10 Jun 2023</span>
+                </div>
+                <div class="resource-tags">
+                  <span class="tag">Chemistry</span>
+                  <span class="tag">Electrochemistry</span>
+                </div>
+                <p>
+                  Detailed notes on electrochemical cells, Nernst equation, and
+                  applications.
+                </p>
+                <div class="actions">
+                  <button class="action-btn view-btn">
+                    <i class="fas fa-eye"></i> View
+                  </button>
+                  <button class="action-btn edit-btn">
+                    <i class="fas fa-edit"></i> Edit
+                  </button>
+                  <button class="action-btn delete-btn">
+                    <i class="fas fa-trash"></i> Delete
+                  </button>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Cheat Sheets Tab -->
+      <div class="tab-content" id="cheatsheets">
+        <div class="resource-section">
+          <h2 class="section-title">
+            <i class="fas fa-scroll"></i> Create Cheat Sheet
+          </h2>
+          <div class="form-group">
+            <label for="cheatsheet-title">Title</label>
+            <input
+              type="text"
+              id="cheatsheet-title"
+              placeholder="e.g. Integration Formulas"
+            />
+          </div>
+          <div class="form-group">
+            <label for="cheatsheet-subject">Subject</label>
+            <select id="cheatsheet-subject">
+              <option value="">Select Subject</option>
+              <option value="physics">Physics</option>
+              <option value="chemistry">Chemistry</option>
+              <option value="maths">Mathematics</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label for="cheatsheet-topic">Topic</label>
+            <input
+              type="text"
+              id="cheatsheet-topic"
+              placeholder="e.g. Integration, Thermodynamics"
+            />
+          </div>
+          <div class="form-group">
+            <label for="cheatsheet-content">Content</label>
+            <textarea
+              id="cheatsheet-content"
+              rows="8"
+              placeholder="Write your cheat sheet content here... Markdown supported"
+            ></textarea>
+          </div>
+          <button class="upload-btn" id="save-cheatsheet-btn">
+            <i class="fas fa-save"></i> Save Cheat Sheet
+          </button>
+        </div>
+
+        <div class="resource-section">
+          <h2 class="section-title">
+            <i class="fas fa-layer-group"></i> My Cheat Sheets
+          </h2>
+          <div class="cheatsheet-grid" id="cheatsheet-grid">
+            <!-- Sample Cheat Sheet Card -->
+            <div class="cheatsheet-card">
+              <h3>Integration Formulas</h3>
+              <div class="resource-tags">
+                <span class="tag">Mathematics</span>
+                <span class="tag">Calculus</span>
+              </div>
+              <p>
+                All basic integration formulas with examples for quick revision
+                before exams.
+              </p>
+              <div class="actions">
+                <button class="action-btn view-btn">
+                  <i class="fas fa-eye"></i> View
+                </button>
+                <button class="action-btn edit-btn">
+                  <i class="fas fa-edit"></i> Edit
+                </button>
+                <button class="action-btn delete-btn">
+                  <i class="fas fa-trash"></i> Delete
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Progress Tab -->
+      <div class="tab-content" id="progress">
+        <div class="resource-section">
+          <h2 class="section-title">
+            <i class="fas fa-chart-line"></i> Study Progress
+          </h2>
+
+          <div class="progress-container">
+            <div class="progress-card">
+              <div class="progress-header">
+                <div class="progress-title">Physics</div>
+                <div>65% Complete</div>
+              </div>
+              <div class="progress-bar">
+                <div class="progress-fill" style="width: 65%"></div>
+              </div>
+              <div class="progress-details">
+                <span>25/38 Topics</span>
+                <span>Last studied: 2 days ago</span>
+              </div>
+            </div>
+
+            <div class="progress-card">
+              <div class="progress-header">
+                <div class="progress-title">Chemistry</div>
+                <div>48% Complete</div>
+              </div>
+              <div class="progress-bar">
+                <div class="progress-fill" style="width: 48%"></div>
+              </div>
+              <div class="progress-details">
+                <span>22/45 Topics</span>
+                <span>Last studied: Today</span>
+              </div>
+            </div>
+
+            <div class="progress-card">
+              <div class="progress-header">
+                <div class="progress-title">Mathematics</div>
+                <div>72% Complete</div>
+              </div>
+              <div class="progress-bar">
+                <div class="progress-fill" style="width: 72%"></div>
+              </div>
+              <div class="progress-details">
+                <span>36/50 Topics</span>
+                <span>Last studied: Yesterday</span>
+              </div>
+            </div>
+          </div>
+
+          <h3 class="section-title" style="margin-top: 40px">
+            <i class="fas fa-bolt"></i> Quick Access
+          </h3>
+          <div class="quick-links">
+            <a href="#" class="quick-link">
+              <i class="fas fa-fire"></i>
+              <span>Weak Topics</span>
+            </a>
+            <a href="#" class="quick-link">
+              <i class="fas fa-star"></i>
+              <span>Important Formulas</span>
+            </a>
+            <a href="#" class="quick-link">
+              <i class="fas fa-clock"></i>
+              <span>Recent Notes</span>
+            </a>
+            <a href="#" class="quick-link">
+              <i class="fas fa-trophy"></i>
+              <span>Strong Areas</span>
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <footer>
+        <p>© 2023 Siddhi's JEE Journey. All rights reserved.</p>
+      </footer>
+    </div>
+
+    <script src="../js/resource.js"></script>
+  </body>
+</html>
